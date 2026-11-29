@@ -1,0 +1,24 @@
+/* Розмітка поля на телефоні: погоджуємо перед етапом 3. */
+.game {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.game-header { font-size: 1rem; }
+
+.board {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+.panel {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 12px;
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лобі — BUSINESS EMPIRE</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <main class="page">
+    <h1 data-i18n="lobby_title">Лобі</h1>
+    <section class="card">
+      <h2 data-i18n="create_room">Створити кімнату</h2>
+      <p class="hint" data-i18n="coming_soon">З'явиться на наступному етапі.</p>
+    </section>
+    <section class="card">
+      <h2 data-i18n="join_room">Приєднатися за кодом</h2>
+      <p class="hint" data-i18n="coming_soon">З'явиться на наступному етапі.</p>
+    </section>
+    <p class="status" id="connection-status" data-i18n="connecting">Підключення…</p>
+  </main>
+  <script src="https://cdn.socket.io/4.8.1/socket.io.min.js" crossorigin="anonymous"></script>
+  <script src="{{ url_for('static', filename='js/socket.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/lobby.js') }}"></script>
+</body>
+</html>

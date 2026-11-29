@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BUSINESS EMPIRE</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <main class="page">
+    <h1 data-i18n="title">BUSINESS EMPIRE</h1>
+    <p data-i18n="tagline">Будуй свою бізнес-імперію разом із друзями.</p>
+    <a class="button" href="{{ url_for('pages.lobby') }}" data-i18n="play">Грати</a>
+    <p class="status" id="connection-status" data-i18n="connecting">Підключення…</p>
+  </main>
+  <script src="https://cdn.socket.io/4.8.1/socket.io.min.js" crossorigin="anonymous"></script>
+  <script src="{{ url_for('static', filename='js/socket.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
